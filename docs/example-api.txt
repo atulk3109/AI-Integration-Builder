@@ -1,0 +1,7 @@
+Workdesk Example API (fictional demo)
+Base URL: https://api.workdesk.example
+Authentication: Authorization: Bearer TOKEN
+GET /v1/users returns {"users": [{"id": "u1"}], "next_page": 2}.
+Pagination uses query parameter page, starting at 1; next_page is null on last page.
+GET /v1/usage returns {"active_users": 2, "api_calls": 120}.
+HTTP 429 indicates rate limiting; Retry-After is in seconds.
